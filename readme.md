@@ -250,66 +250,88 @@ python main.py --mode high_performance
 - Manual controls for ceremony management
 - Test mode for setup verification
 
-## 🎯 Features
+## 🎯 System Features
 
-### Enhanced Student Management
-- Comprehensive student registration with photo capture
-- Student ID validation (format: 11AAA11111)
-- Faculty and graduation level tracking
-- Attendance status management
+### 👤 Enhanced Student Management
+- **Student Registration**: Comprehensive registration with photo capture and validation
+- **ID Format Validation**: Enforced format (11AAA11111) for consistency
+- **Faculty Tracking**: Organize students by academic departments
+- **Profile Management**: Edit, update, and manage student information
 
-### Face Recognition System
-- InsightFace buffalo_l model for accurate recognition
-- Real-time face detection and matching
-- Configurable similarity thresholds
-- Performance optimization for different system capabilities
+![Student Registration Interface](ss/registration.png)
 
-### Anti-Spoofing Protection
-- TensorFlow-based MiniFASNet models
-- Real-time spoofing detection during recognition
-- Configurable spoofing sensitivity
-- Live face validation
+### 🔍 Advanced Face Recognition System
+- **Real-Time Detection**: Live face detection with accuracy indicators
+- **InsightFace Integration**: Buffalo_l model for precise recognition
+- **Configurable Thresholds**: Adjustable similarity settings
+- **Performance Optimization**: Multiple modes for different system capabilities
 
-### QR Code Integration
-- Automatic QR code generation for each student
-- QR-based student lookup and validation
-- Support for manual QR entry and image upload
-- QR code timeout and attempt tracking
+![Face Recognition in Action](ss/facerecognitiongraduationinterface.png)
 
-### Enhanced Visual Feedback System
-- Real-time recognition status indicators
-- Live accuracy percentage display
-- Student information overlay
-- Progress tracking for matching attempts
-- Color-coded status messages (green for success, orange for attempts, red for errors)
-- Interactive feedback with contextual tips and instructions
-- Automatic attendance marking on successful recognition
+### 🛡️ Anti-Spoofing Protection
+- **TensorFlow Models**: MiniFASNet-based spoofing detection
+- **Real-Time Validation**: Live face authenticity verification
+- **Security Alerts**: Immediate notification of spoofing attempts
+- **Configurable Sensitivity**: Adjustable detection parameters
 
-### **Certificate Display System**
-- **Professional Certificate Presentation**: Elegant, ceremony-ready certificate display
-- **Real-time Integration**: Automatic certificate display upon successful face recognition
-- **Fullscreen Ceremony Mode**: Perfect for projectors and large displays during graduations
-- **Dynamic Content**: Displays student name, ID, faculty, and graduation level
-- **Professional Design**: Gold-accented certificates with decorative borders
-- **Manual Controls**: Test mode, clear display, and ceremony management controls
-- **Responsive Design**: Adapts to different screen sizes and resolutions
-- **Instant Display**: Certificate appears immediately after successful QR + face recognition
+![Anti-Spoofing Detection](ss/spoofingdetection.png)
 
-### Data Management
-- JSON-based database with backup functionality
-- Export to multiple formats (CSV, JSON, Excel)
-- Import from CSV and JSON files
+### 📱 QR Code Integration
+- **Dual Validation**: QR code + face recognition for enhanced security
+- **Auto Generation**: Automatic QR code creation for each student
+- **Multiple Input Methods**: Manual entry, camera scanning, or image upload
+- **Timeout Management**: Configurable QR session timeouts
 
-### Reporting and Analytics
-- PDF attendance reports with charts
-- Faculty-wise attendance statistics
-- Visual analytics with matplotlib integration
-- Print-ready QR codes
+### 🏆 Professional Certificate Display
+- **Ceremony Integration**: Seamless certificate presentation during graduations
+- **Fullscreen Mode**: Perfect for projectors and large displays
+- **Real-Time Generation**: Instant certificate creation upon successful recognition
+- **Professional Design**: Elegant gold-accented certificates
 
-### Text-to-Speech Announcements
-- Automated name announcements during recognition
-- Faculty and graduation level reading
-- Configurable voice settings
+![Certificate Display System](ss/certificate.png)
+
+### 📊 Comprehensive Reporting & Analytics
+- **Attendance Tracking**: Real-time attendance monitoring
+- **Visual Analytics**: Charts and graphs for attendance patterns
+- **Export Options**: PDF, CSV, JSON, and Excel formats
+- **Faculty Reports**: Department-wise attendance statistics
+
+![Attendance Reports](ss/graduationattendancereport.png)
+
+### 💼 Student Database Management
+- **Centralized Database**: Complete student information management
+- **Search & Filter**: Advanced search capabilities
+- **Bulk Operations**: Mass import/export functionality
+- **Data Validation**: Automatic data integrity checks
+
+![Student Management Dashboard](ss/studentmanagementtab.png)
+
+## 🎓 Complete Ceremony Workflow
+
+### Pre-Ceremony Setup
+1. **Student Registration** - Register all students with photos
+   ![Registration Process](ss/registration.png)
+
+2. **Database Management** - Organize and verify student data
+   ![Student Management](ss/studentmanagementtab.png)
+
+3. **System Testing** - Test face recognition and certificate display
+   ![Testing Interface](ss/facerecognitiongraduationinterface.png)
+
+### During the Ceremony
+1. **QR Code Scanning** - Student presents QR code for initial validation
+2. **Face Recognition** - Camera captures and validates student identity
+3. **Anti-Spoofing Check** - System verifies authentic live face
+   ![Spoofing Detection](ss/spoofingdetection.png)
+4. **Certificate Display** - Professional certificate appears on screen
+   ![Certificate Presentation](ss/certificate.png)
+5. **Attendance Marking** - Automatic attendance logging
+
+### Post-Ceremony Analytics
+1. **Generate Reports** - Create comprehensive attendance reports
+   ![Attendance Analytics](ss/graduationattendancereport.png)
+2. **Export Data** - Export to various formats for record keeping
+3. **Archive Photos** - Backup all student photos and data
 
 ## 🎓 Ceremony Usage Workflow
 
@@ -417,32 +439,67 @@ For issues or questions:
 
 ## 📋 System Requirements
 
-### Minimum Requirements
-- Python 3.8+
-- 4GB RAM
-- 2GB free disk space
-- USB/Built-in camera
-- Audio output device (for TTS)
-- Display capable of 1024x768 resolution
+### 💻 Minimum Requirements
+- **OS**: Windows 10/11, macOS 10.14+, Ubuntu 18.04+
+- **Python**: 3.8 or higher
+- **RAM**: 4GB (8GB recommended for ceremonies)
+- **Storage**: 2GB free space (4GB recommended)
+- **Camera**: USB/Built-in camera (720p+ recommended)
+- **Display**: 1024x768 minimum (1920x1080+ for ceremonies)
+- **Audio**: Output device for TTS announcements
 
-### Recommended Requirements for Ceremonies
-- Python 3.9+
-- 8GB RAM
-- 4GB free disk space
-- HD camera (720p or better)
-- Projector or large display (1920x1080 recommended)
-- Good lighting conditions for face recognition
-- Stable internet connection (for initial model downloads)
+### 🎪 Ceremony-Specific Requirements
+- **Projector/Large Display**: For certificate presentation
+- **Professional Camera**: HD camera for reliable face recognition
+- **Adequate Lighting**: Well-lit environment for optimal recognition
+- **Stable Power**: UPS recommended for uninterrupted ceremonies
+- **Audio System**: For clear announcements (optional)
 
-### Ceremony Setup Requirements
-- Projector or large screen for certificate display
-- Adequate lighting for face recognition
-- QR code reader or camera for QR scanning
-- Audio system for TTS announcements (optional)
-- Backup power supply recommended
+### 🔧 Technical Dependencies
+- **TensorFlow**: 2.13.0+ for anti-spoofing models
+- **OpenCV**: Computer vision processing
+- **InsightFace**: Face recognition engine
+- **Pillow**: Image processing and certificate generation
+- **pyzbar**: QR code detection and decoding
 
 ---
 
-**Version**: 1.0.0  
-**Last Updated**: 2025  
-**Core Features**: Face Recognition, Anti-Spoofing, QR Validation, TTS Announcements, Data Management
+## 📞 Support & Documentation
+
+For comprehensive support:
+1. 📖 **Check Documentation**: Review module descriptions and troubleshooting
+2. 🔍 **System Requirements**: Ensure all dependencies are met
+3. 🧪 **Test Mode**: Use test features before live ceremonies
+4. 🔧 **Configuration**: Adjust settings for optimal performance
+
+## 📄 License & Credits
+
+This project is designed for educational and commercial graduation ceremony management.
+
+**Key Technologies:**
+- InsightFace for face recognition
+- TensorFlow for anti-spoofing
+- OpenCV for computer vision
+- Tkinter for GUI interface
+
+---
+
+**Version**: 2.0.0  
+**Last Updated**: September 2025  
+**Core Features**: Face Recognition • Anti-Spoofing • QR Validation • Certificate Display • Attendance Analytics
+
+## 🚀 Quick Start
+
+```bash
+# Clone the repository
+git clone <repository-url>
+cd graduation_scanner
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the application
+python main.py
+```
+
+**Ready for your graduation ceremony!** 🎉
